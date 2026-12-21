@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 470" fill="none" aria-hidden="true">
+  <g stroke="#ffffff" stroke-opacity=".30" stroke-width="1" stroke-linejoin="round">
+    <!-- nacelle + tower -->
+    <path d="M236,214 l38,-8 6,20 -38,10z"/>
+    <path d="M252,232 l30,-8 26,232 -40,10z" stroke-opacity=".22"/>
+    <path d="M244,470 l64,-14" stroke-opacity=".22"/>
+    <!-- long blade sweeping up-right -->
+    <path d="M268,208 C300,150 342,72 372,10 C382,26 380,48 366,74 C338,126 302,176 274,216z"/>
+    <!-- second blade -->
+    <path d="M238,214 C176,186 100,152 30,120 C44,108 66,106 92,116 C152,138 208,172 246,206z" stroke-opacity=".24"/>
+    <!-- third blade -->
+    <path d="M256,232 C246,300 236,376 228,452 C214,440 208,420 212,394 C220,336 236,274 250,232z" stroke-opacity=".16"/>
+  </g>
+
+  <!-- rotor diagram -->
+  <g transform="translate(262,330)" stroke="#ffffff" stroke-linecap="round">
+    <circle r="96" stroke-opacity=".16"/>
+    <circle r="70" stroke-opacity=".22" stroke-dasharray="3 7"/>
+    <circle r="44" stroke-opacity=".26"/>
+    <circle r="18" stroke-opacity=".34"/>
+    <circle r="5" stroke-opacity=".55" fill="#ffffff" fill-opacity=".35"/>
+    <g stroke-opacity=".26">
+      <path d="M0,-96V-78M0,96V78M-96,0h18M96,0H78"/>
+      <path d="M-68,-68 -56,-56M68,68 56,56M68,-68 56,-56M-68,68 -56,56"/>
+    </g>
+    <g stroke-opacity=".3" stroke-width="1">
+      <path d="M0,0 0,-44M0,0 38,22M0,0 -38,22"/>
+    </g>
+  </g>
+
+  <g stroke="#ffffff" stroke-opacity=".12" stroke-width="1">
+    <path d="M20,300 H360M262,40 V460"/>
+  </g>
+</svg>

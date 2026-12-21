@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 580" preserveAspectRatio="xMidYMid slice" role="img" aria-label="High-voltage transmission towers carrying overhead lines">
+  <defs>
+    <linearGradient id="px-sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#b6c1cb"/><stop offset=".62" stop-color="#d7dde1"/><stop offset="1" stop-color="#e9ecee"/>
+    </linearGradient>
+    <linearGradient id="px-ground" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#c2c6c2"/><stop offset="1" stop-color="#a9ada9"/>
+    </linearGradient>
+    <g id="px-tower" stroke="#5d6470" fill="none" stroke-linecap="round">
+      <path d="M-34 300 0 0 34 300" stroke-width="4"/>
+      <path d="M-14 74 14 74M-20 124 20 124M-25 176 25 176M-30 236 30 236" stroke-width="3"/>
+      <path d="M-14 74 0 40 14 74M-20 124 0 74 20 124M-25 176-14 124 0 176 14 124 25 176M-30 236-20 176 0 236 20 176 30 236M-34 300-25 236 0 300 25 236 34 300" stroke-width="2.2" opacity=".85"/>
+      <path d="M-78 96h156M-66 152h132" stroke-width="3.4"/>
+      <path d="M-78 96-40 76 0 96M78 96 40 76 0 96M-66 152-34 134 0 152M66 152 34 134 0 152" stroke-width="2" opacity=".7"/>
+      <path d="M-78 96v14M0 96v14M78 96v14M-66 152v14M0 152v14M66 152v14" stroke-width="3"/>
+      <path d="M0 40v-26" stroke-width="3"/>
+    </g>
+  </defs>
+  <rect width="1000" height="580" fill="url(#px-sky)"/>
+  <path d="M0 356c150-22 260 8 392-6 140-15 240 16 356 4 96-10 178 6 252-2v32H0z" fill="#a8b1b4" opacity=".8"/>
+  <rect y="384" width="1000" height="196" fill="url(#px-ground)"/>
+  <path d="M0 452c210 16 356-14 540 4s300 18 460 8" stroke="#b6bab5" stroke-width="1.4" fill="none"/>
+  <path d="M0 516c240 18 380-12 566 6s280 14 434 4" stroke="#b6bab5" stroke-width="1.4" fill="none"/>
+  <g stroke="#6e7480" fill="none" stroke-width="1.8" opacity=".7">
+    <path d="M-30 214C120 268 220 268 356 214M356 214C470 252 570 252 686 218M686 218C770 246 848 246 930 222"/>
+    <path d="M-30 254C120 306 220 306 356 254M356 254C470 290 570 290 686 256M686 256C770 282 848 282 930 258"/>
+    <path d="M-30 170C120 210 220 210 356 170M356 170C470 202 570 202 686 174M686 174C770 198 848 198 930 178"/>
+  </g>
+  <use href="#px-tower" transform="translate(930,178) scale(.44)" opacity=".5"/>
+  <use href="#px-tower" transform="translate(686,174) scale(.62)" opacity=".7"/>
+  <use href="#px-tower" transform="translate(356,170) scale(.9)" opacity=".86"/>
+  <use href="#px-tower" transform="translate(-30,170) scale(1.32)"/>
+</svg>

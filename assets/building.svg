@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 580" preserveAspectRatio="xMidYMid slice" role="img" aria-label="Modern industrial building with a glazed facade">
+  <defs>
+    <linearGradient id="bp-sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#b9c3cc"/><stop offset=".6" stop-color="#d8dde1"/><stop offset="1" stop-color="#eaedee"/>
+    </linearGradient>
+    <linearGradient id="bp-face" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#e4e5e6"/><stop offset="1" stop-color="#c8cacb"/>
+    </linearGradient>
+    <linearGradient id="bp-side" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#c3c6c9"/><stop offset="1" stop-color="#a9acaf"/>
+    </linearGradient>
+    <linearGradient id="bp-glass" x1="0" y1="0" x2=".3" y2="1">
+      <stop offset="0" stop-color="#93a0ad"/><stop offset="1" stop-color="#6c7885"/>
+    </linearGradient>
+  </defs>
+  <rect width="1000" height="580" fill="url(#bp-sky)"/>
+  <path d="M0 300h1000v280H0z" fill="#b9bcb8"/>
+  <path d="M0 330c180 12 320-8 520 4s330 10 480 2" stroke="#aaada9" stroke-width="1.4" fill="none"/>
+  <path d="M148 172h560v308H148z" fill="url(#bp-face)"/>
+  <path d="M708 172h144v308H708z" fill="url(#bp-side)"/>
+  <path d="M148 172h704v-18H148z" fill="#9fa2a4"/>
+  <path d="M180 214h496v96H180z" fill="url(#bp-glass)"/>
+  <path d="M180 344h496v76H180z" fill="url(#bp-glass)" opacity=".85"/>
+  <g stroke="#d7dade" stroke-width="2" opacity=".55">
+    <path d="M242 214v96M304 214v96M366 214v96M428 214v96M490 214v96M552 214v96M614 214v96"/>
+    <path d="M242 344v76M304 344v76M366 344v76M428 344v76M490 344v76M552 344v76M614 344v76"/>
+    <path d="M180 262h496M180 382h496"/>
+  </g>
+  <g stroke="#b3b6b8" stroke-width="1.6">
+    <path d="M708 214h144M708 268h144M708 322h144M708 376h144M708 430h144"/>
+    <path d="M760 172v308M804 172v308"/>
+  </g>
+  <path d="M148 480h704v18H148z" fill="#9a9d9f"/>
+  <path d="M330 498h120v82H330z" fill="#7b848f" opacity=".8"/>
+  <path d="M330 498h120" stroke="#d3d7da" stroke-width="2"/>
+  <g fill="#aeb1ae">
+    <rect x="196" y="112" width="30" height="42" rx="3"/>
+    <rect x="596" y="126" width="22" height="28" rx="3"/>
+  </g>
+  <path d="M96 480h52v100H96z" fill="#c0c3c0"/>
+  <path d="M852 466h58v114h-58z" fill="#b0b3b0"/>
+</svg>

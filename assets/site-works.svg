@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 580" preserveAspectRatio="xMidYMid slice" role="img" aria-label="Earthworks and a graded access road on a wind-farm construction site">
+  <defs>
+    <linearGradient id="sw-sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#b8c2ca"/><stop offset=".6" stop-color="#d6dbde"/><stop offset="1" stop-color="#e6e9ea"/>
+    </linearGradient>
+    <linearGradient id="sw-earth" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#bab6ac"/><stop offset="1" stop-color="#9d9a92"/>
+    </linearGradient>
+    <linearGradient id="sw-pad" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#cbc7bd"/><stop offset="1" stop-color="#b3afa5"/>
+    </linearGradient>
+  </defs>
+  <rect width="1000" height="580" fill="url(#sw-sky)"/>
+  <path d="M0 212 128 150 244 206 356 158 486 218 596 168 726 224 846 172 1000 226v60H0z" fill="#a5aeb0" opacity=".8"/>
+  <path d="M0 264 140 214 268 274 388 226 520 282 646 232 788 288 900 246 1000 276v40H0z" fill="#8e9693"/>
+  <rect y="300" width="1000" height="280" fill="url(#sw-earth)"/>
+  <path d="M0 348c180-28 320 10 520-10s330 14 480-4v64c-160 20-300-12-480 6s-340-22-520 4z" fill="url(#sw-pad)"/>
+  <path d="M0 344c180-28 320 10 520-10s330 14 480-4" stroke="#8f8c84" stroke-width="1.6" fill="none"/>
+  <path d="M0 410c180 24 340-10 520 8s330-12 480 2" stroke="#8f8c84" stroke-width="1.6" fill="none"/>
+  <path d="M120 470c150-22 250 16 380-4s300 12 440-6v46c-150 20-300-8-440 8s-260-14-380 4z" fill="#c2bfb5" opacity=".7"/>
+  <path d="M60 520c200-20 320 14 480-6s320 10 460-6" stroke="#8f8c84" stroke-width="1.4" fill="none" opacity=".6"/>
+  <g fill="#6b6f72">
+    <path d="M612 382h92l16 34h-108z"/>
+    <rect x="600" y="416" width="132" height="34" rx="5"/>
+    <path d="M704 392 800 330l10 12-92 66z"/>
+    <path d="M796 334 824 372l-14 10-28-38z"/>
+    <path d="M806 380c18 4 30 16 32 32l-40 4c-2-14-6-24-14-30z"/>
+    <circle cx="628" cy="456" r="16"/><circle cx="668" cy="456" r="16"/><circle cx="708" cy="456" r="16"/>
+  </g>
+  <g fill="#dfe0dc" opacity=".5">
+    <circle cx="628" cy="456" r="6"/><circle cx="668" cy="456" r="6"/><circle cx="708" cy="456" r="6"/>
+  </g>
+  <g stroke="#7c7f7c" stroke-width="3" stroke-linecap="round">
+    <path d="M180 396v-34M260 388v-34M340 394v-34M420 386v-34"/>
+  </g>
+  <g fill="#c9542f" opacity=".55">
+    <rect x="174" y="356" width="12" height="8"/><rect x="254" y="348" width="12" height="8"/>
+    <rect x="334" y="354" width="12" height="8"/><rect x="414" y="346" width="12" height="8"/>
+  </g>
+</svg>

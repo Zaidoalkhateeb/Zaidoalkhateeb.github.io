@@ -1,0 +1,88 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 580" preserveAspectRatio="xMidYMid slice" role="img" aria-label="Wind farm on a coastal ridge">
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#b9c4cd"/><stop offset=".55" stop-color="#d4dbe0"/><stop offset="1" stop-color="#e8ecee"/>
+    </linearGradient>
+    <linearGradient id="water" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#c3ced6"/><stop offset="1" stop-color="#aebac4"/>
+    </linearGradient>
+    <linearGradient id="hillFar" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#a9b3b6"/><stop offset="1" stop-color="#9aa3a4"/>
+    </linearGradient>
+    <linearGradient id="hillMid" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#9fa69f"/><stop offset="1" stop-color="#8b9289"/>
+    </linearGradient>
+    <linearGradient id="hillNear" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#8d9184"/><stop offset="1" stop-color="#70746a"/>
+    </linearGradient>
+    <linearGradient id="haze" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#ffffff" stop-opacity=".55"/><stop offset="1" stop-color="#ffffff" stop-opacity="0"/>
+    </linearGradient>
+    <path id="blade" d="M0,0 C-3.2,-22 -3.8,-58 -1.4,-95 C0.9,-58 3.4,-22 0,0 Z"/>
+    <g id="rotor">
+      <use href="#blade"/><use href="#blade" transform="rotate(119)"/><use href="#blade" transform="rotate(241)"/>
+      <circle r="3.4"/>
+    </g>
+    <path id="tower" d="M-2.4,0 L-4.4,128 L4.4,128 L2.4,0 Z"/>
+  </defs>
+
+  <rect width="1000" height="580" fill="url(#sky)"/>
+
+  <!-- distant mountains -->
+  <path fill="#b4bec4" d="M0,196 60,176 128,192 196,160 262,186 330,166 402,188 470,158 542,182 618,156 694,178 770,162 848,184 920,164 1000,186 1000,250 0,250Z"/>
+  <path fill="#aab4ba" opacity=".8" d="M0,214 70,200 150,212 230,192 316,212 400,196 486,214 570,194 660,212 742,198 828,214 916,198 1000,212 1000,250 0,250Z"/>
+
+  <!-- water -->
+  <path fill="url(#water)" d="M0,232 H1000 V286 H0Z"/>
+  <g stroke="#d6dee3" stroke-width="1.1" opacity=".7">
+    <path d="M40,246H210M300,252H470M560,244H700M760,258H940M120,266H330M430,270H600M690,272H880"/>
+  </g>
+
+  <!-- mid hills -->
+  <path fill="url(#hillMid)" d="M0,300 C90,268 170,292 250,276 C340,258 402,290 486,272 C560,256 628,286 712,266 C790,248 860,282 1000,262 L1000,400 L0,400Z"/>
+  <path fill="#959c93" opacity=".55" d="M0,330 C110,306 190,330 286,316 C380,302 452,332 548,316 C640,300 720,330 820,314 C890,302 950,318 1000,308 L1000,404 L0,404Z"/>
+
+  <!-- foreground ridge -->
+  <path fill="url(#hillNear)" d="M0,392 C120,354 214,388 320,368 C430,346 506,384 616,362 C726,340 812,378 912,356 C950,348 978,352 1000,346 L1000,580 L0,580Z"/>
+  <path fill="#63665c" opacity=".45" d="M0,470 C140,440 250,470 372,452 C500,432 590,466 714,446 C830,428 918,456 1000,442 L1000,580 L0,580Z"/>
+
+  <!-- service road -->
+  <g fill="none" stroke="#c9cbbf" stroke-width="3.4" opacity=".65" stroke-linecap="round">
+    <path d="M-10,506 C120,470 208,506 322,486 C436,466 520,500 636,478 C748,456 838,486 1010,462"/>
+    <path d="M180,580 C236,530 300,512 360,492"/>
+    <path d="M690,580 C724,528 760,500 812,478"/>
+  </g>
+
+  <!-- turbines -->
+  <g fill="#eef2f3">
+    <use href="#tower" transform="translate(300,300) scale(.50)"/>
+    <use href="#tower" transform="translate(396,278) scale(.62)"/>
+    <use href="#tower" transform="translate(470,250) scale(.80)"/>
+    <use href="#tower" transform="translate(566,230) scale(.92)"/>
+    <use href="#tower" transform="translate(624,262) scale(.74)"/>
+    <use href="#tower" transform="translate(690,178) scale(1.24)"/>
+    <use href="#tower" transform="translate(762,274) scale(.60)"/>
+    <use href="#tower" transform="translate(836,256) scale(.72)"/>
+    <use href="#tower" transform="translate(912,292) scale(.56)"/>
+  </g>
+  <g fill="#f8fafb">
+    <use href="#rotor" transform="translate(300,300) scale(.50) rotate(24)"/>
+    <use href="#rotor" transform="translate(396,278) scale(.62) rotate(-42)"/>
+    <use href="#rotor" transform="translate(470,250) scale(.80) rotate(58)"/>
+    <use href="#rotor" transform="translate(566,230) scale(.92) rotate(-16)"/>
+    <use href="#rotor" transform="translate(624,262) scale(.74) rotate(94)"/>
+    <use href="#rotor" transform="translate(690,178) scale(1.24) rotate(12)"/>
+    <use href="#rotor" transform="translate(762,274) scale(.60) rotate(-68)"/>
+    <use href="#rotor" transform="translate(836,256) scale(.72) rotate(36)"/>
+    <use href="#rotor" transform="translate(912,292) scale(.56) rotate(-30)"/>
+  </g>
+
+  <!-- atmospheric haze -->
+  <rect width="1000" height="300" fill="url(#haze)"/>
+
+  <!-- technical overlay arcs -->
+  <g fill="none" stroke="#ffffff" stroke-opacity=".34">
+    <circle cx="905" cy="470" r="120"/><circle cx="905" cy="470" r="182"/><circle cx="905" cy="470" r="246"/>
+    <path d="M600,580 C660,470 760,400 905,470"/>
+  </g>
+</svg>

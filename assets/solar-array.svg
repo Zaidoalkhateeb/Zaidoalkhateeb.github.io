@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 580" preserveAspectRatio="xMidYMid slice" role="img" aria-label="Rows of photovoltaic panels across an open plain">
+  <defs>
+    <linearGradient id="pv-sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#b7c2cc"/><stop offset=".6" stop-color="#d6dce1"/><stop offset="1" stop-color="#e9eced"/>
+    </linearGradient>
+    <linearGradient id="pv-ground" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#c4c8c4"/><stop offset="1" stop-color="#aeb2ae"/>
+    </linearGradient>
+    <linearGradient id="pv-face" x1="0" y1="0" x2=".4" y2="1">
+      <stop offset="0" stop-color="#798394"/><stop offset="1" stop-color="#4a5265"/>
+    </linearGradient>
+    <g id="pv-panel">
+      <path d="M0 0h64l-9 30H-9z" fill="url(#pv-face)"/>
+      <path d="M0 0h64" stroke="#9ba3af" stroke-width="1"/>
+      <path d="M16 0 8.4 30M32 0 24 30M48 0 39.6 30" stroke="#8d95a4" stroke-width=".8" opacity=".5"/>
+      <path d="M5 30v10M44 30v8" stroke="#767e8a" stroke-width="1.6"/>
+    </g>
+    <g id="pv-row">
+      <use href="#pv-panel" x="0"/><use href="#pv-panel" x="74"/><use href="#pv-panel" x="148"/>
+      <use href="#pv-panel" x="222"/><use href="#pv-panel" x="296"/><use href="#pv-panel" x="370"/>
+    </g>
+  </defs>
+  <rect width="1000" height="580" fill="url(#pv-sky)"/>
+  <circle cx="806" cy="104" r="40" fill="#e6e9ea" opacity=".7"/>
+  <path d="M0 228c130-16 244-6 366-14 132-9 240 8 356-2 110-10 190 2 278-4v32H0z" fill="#a7b0b4"/>
+  <path d="M0 244c140 6 250-6 372 2 128 8 236-6 352 2 106 8 196-4 276 0v18H0z" fill="#98a0a1"/>
+  <rect y="256" width="1000" height="324" fill="url(#pv-ground)"/>
+  <path d="M0 300c180 10 320-8 500 2s320 12 500 4" stroke="#b8bcb7" stroke-width="1.2" fill="none"/>
+  <path d="M0 372c200 14 340-10 520 4s300 14 480 6" stroke="#b8bcb7" stroke-width="1.2" fill="none"/>
+  <use href="#pv-row" transform="translate(-40,252) scale(.42)" opacity=".72"/>
+  <use href="#pv-row" transform="translate(240,250) scale(.42)" opacity=".72"/>
+  <use href="#pv-row" transform="translate(-70,286) scale(.62)" opacity=".82"/>
+  <use href="#pv-row" transform="translate(330,284) scale(.62)" opacity=".82"/>
+  <use href="#pv-row" transform="translate(-120,336) scale(.92)" opacity=".92"/>
+  <use href="#pv-row" transform="translate(420,332) scale(.92)" opacity=".92"/>
+  <use href="#pv-row" transform="translate(-180,414) scale(1.4)"/>
+  <use href="#pv-row" transform="translate(-160,506) scale(1.9)"/>
+</svg>

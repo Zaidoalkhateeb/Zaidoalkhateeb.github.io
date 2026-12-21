@@ -1,0 +1,26 @@
+References photography is illustrative, not verified photography of the named project sites.
+
+Current responsive WebP assignments (640px and 1280px), downloaded from the Pexels image CDN:
+reference-hero: Pexels 31474543
+ivan-sedlo: Pexels 18829015
+rohrsheim: Pexels 32408717
+gaziosmanpasa: Pexels 12726786
+sanko-lender: Pexels 30762642
+volovets: Pexels 29725039
+guney-1: Pexels 32831487
+
+The URLs below also document older source assets retained in this workspace.
+
+Wider-view replacements:
+Rolling hills: https://www.pexels.com/photo/landscape-with-wind-turbines-at-sunset-18829015/
+Agricultural wind farm: https://www.pexels.com/photo/wind-turbines-in-green-field-under-blue-sky-32408717/
+Substation: https://www.pexels.com/photo/electrical-substation-in-arid-environment-30762642/
+Wind farm overview: https://www.pexels.com/photo/panoramic-view-of-wind-turbines-on-a-clear-day-32831487/
+
+Hero: https://www.pexels.com/photo/drone-shot-of-wind-turbines-on-mountains-12726786/
+Resource assessment: https://www.pexels.com/photo/wind-turbines-in-mountains-17579670/
+Turbine supply review: https://www.pexels.com/photo/15973633/
+Technical and financial review: https://www.pexels.com/photo/wind-turbines-on-mountain-with-dramatic-sky-31474543/
+Infrastructure due diligence: https://www.pexels.com/photo/18468536/
+Mountain project evaluation: https://www.pexels.com/photo/scenic-mountain-landscape-with-wind-turbines-29725039/
+Construction and owner engineering: https://www.pexels.com/photo/20296265/

@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 480" role="img" aria-label="Map of Arnavutköy, İstanbul">
+  <rect width="1200" height="480" fill="#ecedea"/>
+
+  <!-- Black Sea -->
+  <path fill="#dde5e9" d="M846,0 C900,26 962,20 1024,40 C1082,58 1140,52 1200,70 L1200,0Z"/>
+  <text x="1108" y="66" font-family="Poppins, Segoe UI, sans-serif" font-size="15" font-style="italic" fill="#8d99a1" text-anchor="middle">Karadeniz</text>
+
+  <!-- Terkos lake -->
+  <path fill="#dde5e9" d="M112,292 C150,276 206,278 238,296 C262,310 250,336 216,346 C176,358 122,350 104,330 C92,316 96,300 112,292Z"/>
+  <text x="176" y="382" font-family="Poppins, Segoe UI, sans-serif" font-size="14" font-style="italic" fill="#8d99a1" text-anchor="middle">Terkos Gölü</text>
+
+  <!-- green areas -->
+  <g fill="#e2e8df">
+    <path d="M300,120 C360,96 440,104 486,132 C524,156 500,196 442,204 C374,214 300,190 288,158 C282,140 288,126 300,120Z"/>
+    <path d="M640,392 C716,372 810,382 856,404 C892,422 862,452 800,458 C722,466 636,446 626,420 C620,406 628,396 640,392Z"/>
+    <path d="M1010,300 C1070,286 1140,296 1176,314 C1200,326 1180,352 1122,358 C1060,364 1004,348 998,328 C994,316 1000,304 1010,300Z"/>
+  </g>
+
+  <!-- minor roads -->
+  <g stroke="#ffffff" stroke-width="3" fill="none" stroke-linecap="round">
+    <path d="M0,150 C140,140 260,166 400,150 C520,136 600,158 720,142 C840,126 940,146 1060,132 C1130,124 1170,130 1200,124"/>
+    <path d="M0,404 C120,396 220,414 340,404 C470,394 560,416 690,406 C820,396 920,414 1050,404 C1120,398 1170,402 1200,398"/>
+    <path d="M212,0 C224,90 206,170 238,258 C266,336 244,406 260,480"/>
+    <path d="M596,0 C608,88 588,158 616,240 C644,322 620,400 638,480"/>
+    <path d="M940,0 C950,72 934,132 956,208 C978,284 960,352 974,480"/>
+    <path d="M74,236 C160,244 236,224 330,236 C420,248 486,230 566,240"/>
+    <path d="M700,300 C790,312 860,294 950,306 C1030,316 1100,302 1200,312"/>
+    <path d="M360,300 C430,318 470,352 520,392"/>
+    <path d="M820,180 C880,206 918,236 960,270"/>
+  </g>
+
+  <!-- primary roads -->
+  <g stroke="#ffffff" stroke-width="7" fill="none" stroke-linecap="round">
+    <path d="M0,326 C130,308 250,336 386,318 C520,300 616,330 750,312 C880,294 1000,320 1200,296"/>
+    <path d="M430,0 C452,110 416,210 462,320 C500,410 476,440 486,480"/>
+    <path d="M1064,0 C1078,88 1052,164 1082,246 C1108,318 1090,400 1104,480"/>
+  </g>
+  <g stroke="#e3e2dc" stroke-width="1.2" fill="none" opacity=".9">
+    <path d="M0,326 C130,308 250,336 386,318 C520,300 616,330 750,312 C880,294 1000,320 1200,296"/>
+    <path d="M430,0 C452,110 416,210 462,320 C500,410 476,440 486,480"/>
+  </g>
+
+  <!-- motorway shields -->
+  <g font-family="Poppins, Segoe UI, sans-serif" font-size="11" font-weight="500">
+    <rect x="1000" y="276" width="46" height="19" rx="4" fill="#d9d9d2"/>
+    <text x="1023" y="290" fill="#6f7472" text-anchor="middle">D020</text>
+    <rect x="424" y="348" width="46" height="19" rx="4" fill="#d9d9d2"/>
+    <text x="447" y="362" fill="#6f7472" text-anchor="middle">D569</text>
+  </g>
+
+  <!-- airport -->
+  <g transform="translate(862,150)">
+    <path d="M0,-9 2.4,-2.6 12,1.2 12,3.4 2.4,1.8 1.4,7.6 4.6,9.6 4.6,11 0,10 -4.6,11 -4.6,9.6 -1.4,7.6 -2.4,1.8 -12,3.4 -12,1.2 -2.4,-2.6Z" fill="#7b8087" transform="rotate(28)"/>
+  </g>
+  <text x="890" y="158" font-family="Poppins, Segoe UI, sans-serif" font-size="14" fill="#6f7472">İstanbul</text>
+  <text x="890" y="176" font-family="Poppins, Segoe UI, sans-serif" font-size="14" fill="#6f7472">Havalimanı</text>
+
+  <!-- place labels -->
+  <text x="540" y="330" font-family="Poppins, Segoe UI, sans-serif" font-size="21" fill="#4a4f55">Arnavutköy</text>
+  <text x="1150" y="428" font-family="Poppins, Segoe UI, sans-serif" font-size="13" fill="#9aa0a2" text-anchor="end">Hadımköy</text>
+  <text x="96" y="126" font-family="Poppins, Segoe UI, sans-serif" font-size="13" fill="#9aa0a2">Karaburun</text>
+</svg>

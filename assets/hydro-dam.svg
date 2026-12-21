@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 580" preserveAspectRatio="xMidYMid slice" role="img" aria-label="Concrete hydropower dam holding back a mountain reservoir">
+  <defs>
+    <linearGradient id="hy-sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#b5c0ca"/><stop offset=".65" stop-color="#d5dbdf"/><stop offset="1" stop-color="#e6eaec"/>
+    </linearGradient>
+    <linearGradient id="hy-water" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#b9c6d0"/><stop offset="1" stop-color="#9dabb7"/>
+    </linearGradient>
+    <linearGradient id="hy-wall" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#d0d2d1"/><stop offset="1" stop-color="#a7aaa9"/>
+    </linearGradient>
+    <linearGradient id="hy-ridge" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#9aa4a6"/><stop offset="1" stop-color="#7f8789"/>
+    </linearGradient>
+  </defs>
+  <rect width="1000" height="580" fill="url(#hy-sky)"/>
+  <path d="M0 226 150 126 268 206 372 148 470 222 560 170 700 246 812 180 920 240 1000 198v70H0z" fill="#a3acb0" opacity=".85"/>
+  <path d="M0 268 118 186 238 262 340 212 452 276 548 228 672 292 790 232 900 288 1000 250v60H0z" fill="url(#hy-ridge)"/>
+  <rect y="296" width="1000" height="88" fill="url(#hy-water)"/>
+  <path d="M60 318h210M330 332h180M600 316h250M120 350h190M460 356h240" stroke="#cdd6dd" stroke-width="2" opacity=".55" stroke-linecap="round"/>
+  <rect y="384" width="1000" height="20" fill="#c6c8c6"/>
+  <rect y="404" width="1000" height="176" fill="url(#hy-wall)"/>
+  <path d="M78 404v176M164 404v176M250 404v176M336 404v176M422 404v176M508 404v176M594 404v176M680 404v176M766 404v176M852 404v176M938 404v176" stroke="#96999a" stroke-width="1.6" opacity=".5"/>
+  <path d="M0 452h1000M0 506h1000" stroke="#9d9f9f" stroke-width="1.2" opacity=".4"/>
+  <path d="M292 404h124v106c0 28-28 48-62 48s-62-20-62-48z" fill="#8f9699" opacity=".7"/>
+  <path d="M600 404h108v92c0 26-24 44-54 44s-54-18-54-44z" fill="#8f9699" opacity=".55"/>
+  <path d="M304 508c14 28 40 46 54 66M356 508c10 30 26 48 34 66M656 498c10 26 28 42 40 60" stroke="#dde2e5" stroke-width="3" opacity=".5" fill="none" stroke-linecap="round"/>
+  <path d="M0 394h1000" stroke="#9fa1a0" stroke-width="1.4"/>
+  <path d="M40 384v-16M140 384v-16M240 384v-16M340 384v-16M440 384v-16M540 384v-16M640 384v-16M740 384v-16M840 384v-16M940 384v-16" stroke="#aeb0ae" stroke-width="2.2" stroke-linecap="round"/>
+</svg>
